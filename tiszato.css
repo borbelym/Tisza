@@ -1,29 +1,33 @@
-body{
+body {
     margin: 0px 20px;
 }
 
-h1{
+h1 {
     position: relative;
     top: -75px;
     left: -30px;
     color: rgb(28, 36, 53);
     padding: 15px 35px;
     background-color: white;
-    width:300px;
+    width: 300px;
     border-radius: 35px;
     margin-bottom: -75px;
 }
 
-p{
+p {
     text-indent: 25px;
 }
 
-h2{
+h2 {
+    font-weight: bold;
     padding: 75px 5px 20px;
     color: rgb(28, 36, 53);
 }
 
-h1, h2, h3, h4 {
+h1,
+h2,
+h3,
+h4 {
     letter-spacing: 2px;
 }
 
@@ -32,42 +36,45 @@ h1, h2, h3, h4 {
     height: 90%;
 }
 
-th{
+th {
     text-align: center;
 }
-td{
+
+td {
     font-style: italic;
     font-size: 90%;
 }
-td:first-child{
+
+td:first-child {
     text-align: right;
     font-weight: lighter;
     font-style: normal;
 }
 
-.elsotable{
+.elsotable {
     margin-top: 75px;
 }
 
-thead{
+thead {
     background-color: rgba(28, 36, 53, 0.4);
 }
 
-tbody{
+tbody {
     background-color: rgba(28, 36, 53, 0.1);
 }
 
-.kozep tr td{
+.kozep tr td {
     text-align: center;
 }
 
-.media p{
+.media p {
     font-size: 90%;
     text-align: justify;
     margin-top: 20px;
 }
 
-.madarkep{
+.madarkep {
+    /* cursor: pointer; */
     width: 100px;
     vertical-align: bottom;
     cursor: pointer;
@@ -77,17 +84,18 @@ small {
     white-space: pre;
 }
 
-.media{
+.media {
     background-color: rgba(28, 36, 53, 0.1);
     border: 3px solid rgba(28, 36, 53, 0.4);
     border-radius: 45px 0px;
 }
 
-.novenykep{
+.novenykep {
+    text-align: center;
     font-style: italic;
 }
 
-.novenykep img{
+.novenykep img {
     width: 100%;
     max-width: 500px;
     padding: 20px;
@@ -96,12 +104,12 @@ small {
     border-radius: 10px;
 }
 
-.keplink{
+.keplink {
     cursor: pointer;
 }
 
-#turizmuskep{
+#turizmuskep {
     width: 80%;
     height: 80%;
-    margin: 0px auto;  
+    margin: 0px auto;
 }
